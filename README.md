@@ -7,6 +7,25 @@ My interests include incident response, threat analysis, and hands-on problem so
 
 ---
 
+## Certifications
+
+The following certifications support my hands-on training and academic coursework in cybersecurity and IT systems:
+
+- **GIAC Security Essentials (GSEC)** – 2025  
+- **GIAC Foundational Cybersecurity Technologies (GFACT)** – 2025  
+- **CompTIA Security+ CE** – 2025  
+- **CompTIA Network+ CE** – 2023  
+- **CompTIA A+ CE** – 2023  
+- **CompTIA Project+** – 2023  
+- **LPI Linux Essentials** – 2024  
+- **ITIL 4 Foundation** – 2022  
+- **Microsoft Specialist: Server Virtualization with Windows Server Hyper-V and System Center** – 2017  
+- **Microsoft Certified Professional (MCP)** – 2017  
+- **VMware Certified Associate – Data Center Virtualization (VCA-DCV)** – 2015  
+- **VMware Certified Associate – Network Virtualization (VCA-NV)** – 2015
+
+---
+
 ## National Cyber League (NCL) Capture The Flag Experience
 
 I recently competed in the **National Cyber League (NCL) Fall 2025 Capture The Flag (CTF)** as part of the **SANS Technology Institute**.
